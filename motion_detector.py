@@ -141,3 +141,7 @@ while True:
 # ================== CLEANUP ==================
 cap.release()
 cv2.destroyAllWindows()
+
+
+# this is the chenge we made
+how are you doing today
